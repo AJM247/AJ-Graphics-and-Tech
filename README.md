@@ -20,3 +20,5 @@ The homepage uses a starter AJ monogram. Replace it with your company logo when 
 4. Push future changes to the production branch to update the live site.
 
 Vercel Git deployment guide: https://vercel.com/docs/git
+
+The tool badges use brand icons from Simple Icons (https://github.com/simple-icons/simple-icons). The badges illustrate tools relevant to the listed services.

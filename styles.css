@@ -55,7 +55,7 @@ footer a:hover { color: var(--accent); }
 main { background: radial-gradient(ellipse at 14% 6%, #eaf3ff 0, transparent 33rem), var(--paper); }
 .hero-shell { position: relative; isolation: isolate; }
 .hero-network { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
-.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(24px, 4vw, 76px); padding-block: clamp(45px, 5.5vw, 90px); }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(24px, 4vw, 76px); padding-block: clamp(45px, 5.5vw, 90px) clamp(28px, 3.2vw, 48px); }
 .eyebrow { display: flex; align-items: center; gap: 9px; font-size: 11px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
 .eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: 0 0 8px; }
 h1, h2, h3 { letter-spacing: -.065em; line-height: 1; }
@@ -74,10 +74,68 @@ h1 em { color: var(--accent); font-style: normal; }
 .actions { display: flex; gap: 11px; margin-top: 30px; flex-wrap: wrap; }
 .hero-art { background: #e8f2ff; border: 1px solid #dbe8f8; border-radius: var(--radius); overflow: hidden; }
 .hero-art img { width: 100%; height: auto; aspect-ratio: 1.24; object-fit: cover; }
-.capabilities { border-block: 1px solid var(--line); }
-.capabilities ul { display: grid; grid-template-columns: repeat(4, 1fr); list-style: none; padding: 0; margin-block: 0; }
-.capabilities li { padding: 19px 8px; text-align: center; font-size: clamp(10px, 1vw, 12px); font-weight: 760; text-transform: uppercase; letter-spacing: .13em; }
-.capabilities li + li { border-left: 1px solid var(--line); }
+.tools-strip {
+  display: grid;
+  gap: 12px;
+  padding-bottom: clamp(24px, 3.4vw, 50px);
+}
+.tools-window {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #bdcfe7 transparent;
+}
+.tools-window:focus-visible { outline-offset: 2px; border-radius: 9px; }
+.tools-track {
+  display: flex;
+  justify-content: safe center;
+}
+.tools-row {
+  display: flex;
+  gap: 12px;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 1px 12px 5px 0;
+  list-style: none;
+}
+.tools-row li {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 9px;
+  min-height: 45px;
+  padding: 9px 13px;
+  border: 1px solid #dce7f4;
+  border-radius: 10px;
+  background: #ebf2fb;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.tools-row img { flex: 0 0 22px; object-fit: contain; }
+.tools-row[data-repeat] { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tools-strip[data-marquee] .tools-window { overflow-x: hidden; }
+  .tools-strip[data-marquee] .tools-track {
+    width: max-content;
+    justify-content: flex-start;
+    animation: tools-marquee 36s linear infinite;
+  }
+  .tools-strip[data-marquee] .tools-row[data-repeat] { display: flex; }
+  .tools-strip[data-marquee] .tools-window:nth-child(2) .tools-track { animation-direction: reverse; }
+  .tools-strip[data-marquee] .tools-window:focus { overflow-x: auto; }
+  .tools-strip[data-marquee] .tools-window:focus .tools-track { animation-play-state: paused; }
+}
+
+@media (hover: hover) {
+  .tools-window:hover .tools-track { animation-play-state: paused; }
+}
+
+@keyframes tools-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-33.333333%); }
+}
 
 .section { padding-block: clamp(68px, 8vw, 125px); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
@@ -137,9 +195,6 @@ footer { border-top: 1px solid var(--line); }
   .hero { gap: 30px; padding-block: 50px 30px; }
   h1 { font-size: clamp(49px, 10vw, 78px); margin-block: 16px; }
   .hero-art img { aspect-ratio: 1.45; }
-  .capabilities ul { grid-template-columns: repeat(2, 1fr); }
-  .capabilities li:nth-child(3) { border-left: 0; }
-  .capabilities li:nth-child(n+3) { border-top: 1px solid var(--line); }
   .section-heading { display: grid; gap: 13px; }
   .service-grid { grid-template-columns: 1fr; }
   .service { min-height: 0; }

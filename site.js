@@ -22,6 +22,33 @@ document.addEventListener("keydown", (event) => {
 });
 mobileLayout.addEventListener("change", closeMenu);
 
+const toolsStrip = document.querySelector(".tools-strip");
+const toolWindows = toolsStrip.querySelectorAll(".tools-window");
+const toolMotion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+
+for (const viewport of toolWindows) {
+  const original = viewport.querySelector(".tools-row");
+  const repeat = original.cloneNode(true);
+  repeat.setAttribute("aria-hidden", "true");
+  repeat.setAttribute("data-repeat", "");
+  // A second repeat keeps the full viewport covered at the loop boundary.
+  original.after(repeat, repeat.cloneNode(true));
+  viewport.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "touch" && toolMotion.matches) viewport.focus({ preventScroll: true });
+  });
+  viewport.addEventListener("blur", () => {
+    if (toolMotion.matches) viewport.scrollLeft = 0;
+  });
+}
+
+function syncToolMotion() {
+  toolsStrip.toggleAttribute("data-marquee", toolMotion.matches);
+  for (const viewport of toolWindows) viewport.scrollLeft = 0;
+}
+
+toolMotion.addEventListener("change", syncToolMotion);
+syncToolMotion();
+
 const form = document.querySelector("#project-form");
 const serviceField = form.elements.namedItem("service");
 const formAction = document.querySelector("#form-action");
