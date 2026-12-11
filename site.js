@@ -22,25 +22,6 @@ document.addEventListener("keydown", (event) => {
 });
 mobileLayout.addEventListener("change", closeMenu);
 
-const hero = document.querySelector(".hero-shell");
-const glow = hero.querySelector(".hero-glow");
-const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-function hideHeroGlow() {
-  hero.removeAttribute("data-pointer-active");
-}
-
-hero.addEventListener("pointermove", (event) => {
-  if (event.pointerType !== "mouse" || motionPreference.matches) return;
-
-  const bounds = hero.getBoundingClientRect();
-  glow.style.setProperty("--glow-x", `${event.clientX - bounds.left}px`);
-  glow.style.setProperty("--glow-y", `${event.clientY - bounds.top}px`);
-  hero.setAttribute("data-pointer-active", "");
-});
-hero.addEventListener("pointerleave", hideHeroGlow);
-motionPreference.addEventListener("change", hideHeroGlow);
-
 const form = document.querySelector("#project-form");
 const serviceField = form.elements.namedItem("service");
 const formAction = document.querySelector("#form-action");
