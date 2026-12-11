@@ -59,12 +59,6 @@ if (whatsapp) {
   formHelp.textContent = "Review and send your message in your email app.";
 }
 
-for (const link of document.querySelectorAll("[data-service]")) {
-  link.addEventListener("click", () => {
-    serviceField.value = link.dataset.service;
-  });
-}
-
 formAction.disabled = false;
 form.addEventListener("submit", (event) => {
   event.preventDefault();

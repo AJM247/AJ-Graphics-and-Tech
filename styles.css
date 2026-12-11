@@ -148,9 +148,7 @@ h2 { margin-top: 15px; font-size: clamp(43px, 5.15vw, 78px); font-weight: 770; }
 .service p { margin: 10px 0 25px; }
 .service a { margin-top: auto; font-weight: 730; font-size: 14px; border-bottom: 1px solid var(--line); padding-bottom: 5px; }
 .service a:hover { color: var(--accent); }
-.service-links { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 8px 14px; margin-top: auto; }
-.service-links a { margin-top: 0; }
-.service-links a:first-child { color: var(--accent); }
+.service-grid > article > a { color: var(--accent); }
 .service-help { background: #e3eeff; justify-content: center; }
 .service-help a { margin-top: 0; }
 
