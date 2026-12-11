@@ -1,13 +1,166 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AJ Graphics and Tech | Graphic Design, Web Development &amp; Digital Marketing</title><meta name="description" content="AJ Graphics and Tech offers graphic design, web development, social media marketing and digital marketing."><link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🎨</text></svg>"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body><header id="site-header"></header><main>
-<section class="hero"><div class="wrap"><div><span class="pill"><i></i>Now taking new projects</span><h1>Your brand, <span class="rot" id="rot">designed</span><span class="caret"></span> to be seen.</h1><p class="lead">AJ Graphics and Tech helps businesses look sharp, work online and reach more customers, from the logo to the website to the ad campaign.</p><div class="cta"><a class="btn" href="contact.html">Start your project</a><a class="ghost" href="services.html">See our services</a></div></div>
-<div class="pwrap"><div class="press" role="img" aria-label="Overlapping cyan, magenta and yellow circles, the colors of print design"><i class="c"></i><i class="m"></i><i class="y"></i></div><b>AJ</b><span class="chip">🎨 Design</span><span class="chip">💻 Web</span><span class="chip">📈 Ads</span></div></div></section>
-<div class="marq" aria-hidden="true"><div class="track"><span>Graphic Design</span><span>Web Development</span><span>Social Media</span><span>Digital Marketing</span><span>Branding</span><span>SEO</span><span>Graphic Design</span><span>Web Development</span><span>Social Media</span><span>Digital Marketing</span><span>Branding</span><span>SEO</span></div></div>
-<section><div class="wrap"><h2>One team for your whole brand</h2><div class="cards">
-<div class="card"><span class="ic">🎨</span><h3>Graphic Design</h3><p>Logos, branding and visuals that make people remember you.</p></div>
-<div class="card"><span class="ic">💻</span><h3>Web Development</h3><p>Fast, mobile-friendly websites that turn visitors into customers.</p></div>
-<div class="card"><span class="ic">📱</span><h3>Social Media Marketing</h3><p>On-brand content and community management that keeps people engaged.</p></div>
-<div class="card"><span class="ic">📈</span><h3>Digital Marketing</h3><p>SEO and ad campaigns that reach people already looking for you.</p></div></div>
-<div class="cta"><a class="ghost" href="services.html">All services in detail</a></div></div></section>
-<section><div class="wrap"><div class="count"><div><b data-count="50" data-suf="+">0</b><span>Projects delivered</span></div><div><b data-count="30" data-suf="+">0</b><span>Happy clients</span></div><div><b data-count="4">0</b><span>Core services</span></div><div><b data-count="24" data-suf="h">0</b><span>Reply time</span></div></div></div></section>
-<section><div class="wrap"><h2>How a project works</h2><ol class="steps"><li><h3>Talk</h3><p>You tell us about your business, customers and goals.</p></li><li><h3>Plan</h3><p>We send a clear scope, timeline and price before work starts.</p></li><li><h3>Create</h3><p>We design and build, sharing progress so you can give feedback early.</p></li><li><h3>Launch</h3><p>We go live, then stay available for updates and support.</p></li></ol></div></section>
-<section class="band"><div class="wrap"><h2>Ready to start your project?</h2><a class="btn" href="contact.html">Get a free quote</a></div></section></main><footer id="site-footer"></footer><script src="layout.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AJ Graohics and Tech offers graphic design, web development, custom websites, digital and social media marketing, UI/UX, and video editing.">
+  <meta name="theme-color" content="#f2f7fd">
+  <title>AJ Graohics and Tech | Design, Development & Marketing</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <script src="contact.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="AJ Graohics and Tech home">
+        <span class="brand-mark" aria-hidden="true">AJ</span>
+        <span>AJ Graohics<br><small>and Tech</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a class="button button-small button-nav" href="#contact">Let's talk <span class="arrow" aria-hidden="true"></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Creative &amp; technology agency</p>
+        <h1 id="hero-title">Design. Build.<br><em>Grow online.</em></h1>
+        <p class="hero-description">Get the design, website, and marketing support you need to launch a business, refresh your brand, or reach new customers.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#contact">Start a project <span class="arrow" aria-hidden="true"></span></a>
+          <a class="button button-outline" href="#services">Explore services <span class="arrow arrow-down" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/hero.webp" alt="" width="1400" height="933" fetchpriority="high">
+      </figure>
+    </section>
+
+    <div class="capabilities">
+      <ul class="wrap" aria-label="Capabilities">
+        <li>Design</li><li>Development</li><li>Marketing</li><li>Video</li>
+      </ul>
+    </div>
+
+    <section class="section wrap" id="services" aria-labelledby="services-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Our services</p><h2 id="services-title">How we can help.</h2></div>
+        <p>Choose the service you need, or bring a few together for one project.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">*</div>
+          <h3>Graphics Designing</h3>
+          <p>Create a consistent look with logos, brand assets, presentations, and print or digital graphics.</p>
+          <a href="#contact" data-service="Graphics Designing" aria-label="Discuss Graphics Designing">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Web Development</h3>
+          <p>Build or improve your website with responsive front-end development, integrations, and updates.</p>
+          <a href="#contact" data-service="Web Development" aria-label="Discuss Web Development">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">[]</div>
+          <h3>Custom Website</h3>
+          <p>Create a bespoke company website, landing page, or online store shaped around your business and customers.</p>
+          <a href="#contact" data-service="Custom Website" aria-label="Discuss Custom Website">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">+</div>
+          <h3>Digital Marketing</h3>
+          <p>Reach customers through search, paid campaigns, and clear measurement tied to your goals.</p>
+          <a href="#contact" data-service="Digital Marketing" aria-label="Discuss Digital Marketing">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">#</div>
+          <h3>Social Media Marketing</h3>
+          <p>Plan posts, create content, and run campaigns that help your business show up consistently on social platforms.</p>
+          <a href="#contact" data-service="Social Media Marketing" aria-label="Discuss Social Media Marketing">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">&lt;&gt;</div>
+          <h3>UI/UX</h3>
+          <p>Make your website or app easier to use with user flows, wireframes, and interactive prototypes.</p>
+          <a href="#contact" data-service="UI/UX" aria-label="Discuss UI/UX">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="service">
+          <div class="service-icon" aria-hidden="true">&#9654;</div>
+          <h3>Video Editing</h3>
+          <p>Turn raw footage into polished social clips, promos, and explainers with clear pacing, captions, and sound.</p>
+          <a href="#contact" data-service="Video Editing" aria-label="Discuss Video Editing">Discuss this service <span class="arrow" aria-hidden="true"></span></a>
+        </article>
+        <div class="service service-help">
+          <h3>Have a project in mind?</h3>
+          <p>Share what you want to achieve and where you need help.</p>
+          <a href="#contact">Tell us about it <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow"><span></span> About AJ</p>
+        <h2 id="about-title">From the first sketch<br>to launch.</h2>
+        <p>AJ Graohics and Tech is a creative and technology agency for businesses that need support with design, websites, marketing, or video. We work from a clear brief and agree on what to deliver before production begins.</p>
+      </div>
+      <ol class="process">
+        <li><h3>Define</h3><p>Set the goals, audience, and scope of the project.</p></li>
+        <li><h3>Design</h3><p>Review concepts and refine the direction together.</p></li>
+        <li><h3>Deliver</h3><p>Review the final work and get the files or handoff details you need.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow"><span></span> Start a project</p>
+          <h2 id="contact-title">Tell us what you<br>have in mind.</h2>
+          <p>Tell us what you’re building, what you need, and when you’d like to launch.</p>
+          <div id="contact-links" class="contact-links" hidden></div>
+        </div>
+        <form id="project-form" aria-describedby="form-help">
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
+            <label>Email address<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+          </div>
+          <label>What do you need?
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Graphics Designing</option>
+              <option>Web Development</option>
+              <option>Custom Website</option>
+              <option>Digital Marketing</option>
+              <option>Social Media Marketing</option>
+              <option>UI/UX</option>
+              <option>Video Editing</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Project details<textarea name="details" rows="4" maxlength="1500" required></textarea></label>
+          <p id="form-help">Download a copy of your project brief.</p>
+          <button class="button button-primary" id="form-action" type="submit" disabled><span id="form-action-text">Download project brief</span> <span class="arrow" aria-hidden="true"></span></button>
+          <p id="form-status" role="status"></p>
+          <noscript>Enable JavaScript to create your project brief.</noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AJ</span><span>AJ Graohics<br><small>and Tech</small></span></a>
+      <p>© <span id="year">2026</span> AJ Graohics and Tech</p>
+      <a href="#top">Back to top <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+</body>
+</html>

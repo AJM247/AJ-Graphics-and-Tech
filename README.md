@@ -1,41 +1,22 @@
-# AJ Graphics and Tech — Website
+# AJ Graohics and Tech
 
-Multipage, fully animated static website. No build step, no dependencies — Vercel serves it as-is.
+A responsive studio website built with HTML, CSS, and vanilla JavaScript. The source has no dependencies or build step.
 
-## Pages
-- `index.html` — Home
-- `services.html` — all 8 services
-- `portfolio.html` — filterable project cards
-- `about.html` — story, values, FAQ
-- `contact.html` — enquiry form
+## Preview locally
 
-## Edit your details
-Open `js/main.js` and change the `SITE` object at the top (email, phone, WhatsApp number, social links).
-Also update the email/phone shown in `contact.html`.
-Services are defined once in the `SERVICES` array in the same file — edit them there and every page updates.
+Open `index.html` in your browser, or run `python -m http.server 8000` from this folder and visit http://localhost:8000.
 
-## Deploy: GitHub + Vercel
-1. Create a new repo on GitHub (e.g. `aj-graphics-and-tech`).
-2. In this folder run:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial site"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/aj-graphics-and-tech.git
-   git push -u origin main
-   ```
-3. Go to vercel.com → **Add New → Project** → import the repo.
-4. Framework Preset: **Other**. Leave build command and output directory empty. Click **Deploy**.
-5. Add your domain in Project → Settings → Domains.
+## Set up your inquiries
 
-Every `git push` to `main` redeploys automatically.
+Edit `contact.js` and add the company's published email address, WhatsApp number, or both. Use the country code and digits only for WhatsApp. With both channels set, the form opens a WhatsApp draft and the contact section also displays the email link. With only email set, the form opens an email draft. Visitors review and send their own messages. With neither channel set, the form prepares a downloadable brief.
 
-## Make the contact form send real emails
-The form currently opens the visitor's email app (works with zero setup). For a proper form, create a free
-Formspree or Web3Forms endpoint and replace the `mailto:` line in `initForm()` inside `js/main.js` with a `fetch()` POST.
+The homepage uses a starter AJ monogram. Replace it with your company logo when available and review the company name before launch.
 
-## Run locally
-```bash
-npx serve .
-```
+## Deploy through GitHub and Vercel
+
+1. Extract the ZIP. Create a repository in your GitHub account and upload the **contents** of this folder. Keep `index.html`, `vercel.json`, and `assets/` at the repository root.
+2. In your Vercel dashboard, choose **Add New → Project** and import the GitHub repository. Choose the **Other** framework preset if prompted. Use the repository root and keep the build and install commands empty. The configuration serves files from the repository root.
+3. Click **Deploy**. Open the generated Vercel URL, check it on your phone, and verify the project form routes to your business email or WhatsApp.
+4. Push future changes to the production branch to update the live site.
+
+Vercel Git deployment guide: https://vercel.com/docs/git
