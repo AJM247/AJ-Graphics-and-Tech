@@ -12,6 +12,8 @@ The homepage links to seven individual pages under `services/`. Each page links 
 
 Edit `contact.js` and add the company's published email address, WhatsApp number, or both. Use the country code and digits only for WhatsApp. With both channels set, the form opens a WhatsApp draft and the contact section also displays the email link. With only email set, the form opens an email draft. Visitors review and send their own messages. With neither channel set, the form prepares a downloadable brief.
 
+The service pages display proposed package rates in PKR. Review the regular prices, 20% discounted prices, and included work in the individual pages under `services/` before publishing. Each package and service CTA links to WhatsApp at `03328910495`.
+
 The homepage uses a starter AJ monogram. Replace it with your company logo when available and review the company name before launch.
 
 ## Deploy through GitHub and Vercel
