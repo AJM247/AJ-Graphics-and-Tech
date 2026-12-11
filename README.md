@@ -1,4 +1,4 @@
-# AJ Graohics and Tech
+# AJ Graphics and Tech
 
 A responsive multi-page studio website built with HTML, CSS, and vanilla JavaScript. The source has no dependencies or build step.
 
