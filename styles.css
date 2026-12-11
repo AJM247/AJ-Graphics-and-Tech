@@ -180,26 +180,31 @@ h2 { margin-top: 15px; font-size: clamp(43px, 5.15vw, 78px); font-weight: 770; }
   color: var(--ink);
 }
 :is(.service-detail, .home-page) .wrap { max-width: 1140px; }
-:is(.service-detail, .home-page) .site-header {
+:is(.service-detail, .home-page, .blog-page) .site-header {
   background: #fff;
   color: var(--ink);
   border-color: var(--line);
 }
-:is(.service-detail, .home-page) .header-inner { min-height: 68px; }
-:is(.service-detail, .home-page) .site-header .brand small { color: var(--muted); }
-:is(.service-detail, .home-page) .site-header .brand-mark { background: #244c84; width: 36px; height: 36px; font-size: 18px; }
-:is(.service-detail, .home-page) .site-header nav { gap: 24px; font-size: 13px; }
-:is(.service-detail, .home-page) .site-header nav > a:not(.button):hover { color: var(--accent); }
-:is(.service-detail, .home-page) .site-header :focus-visible { outline-color: var(--accent); }
-:is(.service-detail, .home-page) .menu-toggle { color: var(--ink); border-color: var(--line); }
-:is(.service-detail, .home-page) .button { min-height: 43px; padding-inline: 15px; gap: 10px; font-size: 13px; border-radius: 8px; }
-:is(.service-detail, .home-page) .button-small { min-height: 36px; }
+:is(.service-detail, .home-page, .blog-page) .header-inner { min-height: 68px; }
+:is(.service-detail, .home-page, .blog-page) .site-header .brand small { color: var(--muted); }
+:is(.service-detail, .home-page, .blog-page) .site-header .brand-mark { background: #244c84; width: 36px; height: 36px; font-size: 18px; }
+:is(.service-detail, .home-page, .blog-page) .site-header nav { gap: 24px; font-size: 13px; }
+:is(.service-detail, .home-page, .blog-page) .site-header nav > a:not(.button):hover { color: var(--accent); }
+:is(.service-detail, .home-page, .blog-page) .site-header :focus-visible { outline-color: var(--accent); }
+:is(.service-detail, .home-page, .blog-page) .menu-toggle { color: var(--ink); border-color: var(--line); }
+:is(.service-detail, .home-page, .blog-page) .button { min-height: 43px; padding-inline: 15px; gap: 10px; font-size: 13px; border-radius: 8px; }
+:is(.service-detail, .home-page, .blog-page) .button-small { min-height: 36px; }
 :is(.service-detail, .home-page) .button-primary,
-:is(.service-detail, .home-page) .button-nav { background: #2357a3; border-color: #2357a3; color: #fff; }
+:is(.service-detail, .home-page, .blog-page) .button-nav { background: #2357a3; border-color: #2357a3; color: #fff; }
 :is(.service-detail, .home-page) .button-primary:hover,
-:is(.service-detail, .home-page) .button-nav:hover { background: #194582; border-color: #194582; }
+:is(.service-detail, .home-page, .blog-page) .button-nav:hover { background: #194582; border-color: #194582; }
 :is(.service-detail, .home-page) .button-outline { background: #fff; border-color: #d6e1ed; color: var(--ink); }
 :is(.service-detail, .home-page) .button-outline:hover { background: #f0f5fb; }
+
+.blog-page main { min-height: 60vh; }
+.blog-page h1 { margin: 0 0 16px; color: #194d80; font-size: clamp(32px, 5vw, 56px); }
+.blog-page main p { color: var(--muted); line-height: 1.65; }
+.blog-page #navigation [aria-current="page"] { color: var(--accent); }
 
 .breadcrumbs {
   width: auto;
@@ -644,7 +649,7 @@ footer { border-top: 1px solid var(--line); }
   section { scroll-margin-top: 73px; }
   nav { width: 100%; padding: 12px 0; }
   .menu-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 7px 11px; border: 1px solid #728eb6; border-radius: 7px; color: white; background: transparent; font-weight: 700; }
-  .menu-toggle[aria-expanded="false"] + nav { display: none; }
+  .menu-toggle:not([hidden])[aria-expanded="false"] + nav { display: none; }
   .menu-toggle[aria-expanded="true"] span { transform: rotate(45deg); }
   nav { flex-wrap: wrap; gap: 8px 18px; border-top: 1px solid #48658c; }
   nav > a:not(.button) { padding-block: 11px; }
@@ -659,8 +664,8 @@ footer { border-top: 1px solid var(--line); }
   .section-heading { display: grid; gap: 13px; }
   .service-grid { grid-template-columns: 1fr; }
   .service { min-height: 0; }
-  :is(.service-detail, .home-page) .header-inner { min-height: 63px; }
-  :is(.service-detail, .home-page) .site-header nav { gap: 8px 18px; border-color: var(--line); }
+  :is(.service-detail, .home-page, .blog-page) .header-inner { min-height: 63px; }
+  :is(.service-detail, .home-page, .blog-page) .site-header nav { gap: 8px 18px; border-color: var(--line); }
   .breadcrumbs { padding-top: 13px; }
   .breadcrumbs > a:not(.button) { padding-block: 4px; }
   .service-hero, .service-overview, .package-grid { grid-template-columns: 1fr; }
